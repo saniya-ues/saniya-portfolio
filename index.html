@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Saniya | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Saniya</h1>
+    <p>B.Tech AIML student and web developer in the making</p>
+    <a class="btn" href="#projects">See my projects</a>
+  </header>
+  <nav>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+  <main>
+    <section id="about">
+      <h2>About Me</h2>
+      <div class="about">
+        <figure>
+          <img src="profile.jpg" alt="Portrait of Saniya">
+        </figure>
+        <div>
+          <p>Hi, I'm Saniya, a second-year B.Tech student in Artificial Intelligence and Machine Learning who likes turning small ideas into working web pages. I started with a broken college club website and have been fixing things ever since.</p>
+          <blockquote><em>I learn best by building something, breaking it, and then figuring out why.</em></blockquote>
+        </div>
+      </div>
+    </section>
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul class="skills">
+        <li>HTML5</li>
+        <li>CSS3</li>
+        <li>Python</li>
+        <li>Basic JavaScript</li>
+        <li>Git &amp; GitHub</li>
+        <li>Teamwork</li>
+      </ul>
+    </section>
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="cards">
+        <article>
+          <img src="project1.jpg" alt="Recipe finder app showing three dish cards">
+          <div>
+            <h3>Recipe Finder</h3>
+            <small>Built with HTML and CSS</small>
+            <p>A simple page that lists dishes by ingredient, built for my hostel mess group.</p>
+          </div>
+        </article>
+        <article>
+          <img src="project2.jpg" alt="Weather widget showing 24 degrees and partly cloudy">
+          <div>
+            <h3>Weather Widget</h3>
+            <small>Built with HTML and JavaScript</small>
+            <p>Shows the temperature and sky conditions for a city typed in by the user.</p>
+          </div>
+        </article>
+        <article>
+          <img src="project3.jpg" alt="Bar chart of monthly spending in a budget tracker">
+          <div>
+            <h3>Budget Tracker</h3>
+            <small>Built with HTML and CSS</small>
+            <p>A monthly spending chart that helped me stop overspending on snacks.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section id="contact">
+      <h2>Contact</h2>
+      <form action="#" method="post">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" placeholder="Your full name" required>
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com" required>
+        <label for="message">Message</label>
+        <textarea id="message" name="message" placeholder="What would you like to talk about?" required></textarea>
+        <button type="submit">Send message</button>
+      </form>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2026 Saniya. Built by hand with HTML and CSS.</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,94 @@
+/* Colour scheme */
+:root {
+  --ink: #1d2340;
+  --paper: #f5f6fb;
+  --white: #ffffff;
+  --indigo: #3d44c4;
+  --indigo-dark: #2c32a0;
+  --lilac: #dfe3ff;
+  --amber: #f2b134;
+  --muted: #5b627f;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: "Manrope", Arial, sans-serif;
+  line-height: 1.7;
+  color: var(--ink);
+  background: var(--paper);
+}
+
+h1, h2, h3 { font-family: "Space Grotesk", Arial, sans-serif; line-height: 1.2; }
+a { color: var(--indigo); }
+a:hover { color: var(--indigo-dark); text-decoration-thickness: 2px; }
+:focus-visible { outline: 3px solid var(--amber); outline-offset: 2px; }
+
+/* Header and buttons */
+header { background: var(--ink); color: var(--white); padding: 80px max(24px, calc((100% - 872px) / 2)) 64px; }
+header h1 { font-size: 3.4rem; }
+header p { color: var(--lilac); margin-top: 8px; font-size: 1.1rem; }
+.btn, button {
+  display: inline-block; background: var(--amber); color: var(--ink);
+  font-family: inherit; font-weight: 600; font-size: 1rem; text-decoration: none;
+  padding: 12px 26px; border: 0; border-radius: 8px; cursor: pointer;
+  transition: background .2s, transform .2s;
+}
+header .btn { margin-top: 26px; }
+.btn:hover, button:hover { background: var(--white); color: var(--indigo-dark); transform: translateY(-2px); }
+
+/* Navigation */
+nav { background: var(--white); border-bottom: 1px solid var(--lilac); position: sticky; top: 0; z-index: 5; }
+nav ul { list-style: none; display: flex; flex-wrap: wrap; gap: 8px 28px; max-width: 920px; margin: 0 auto; padding: 14px 24px; }
+nav a { color: var(--ink); text-decoration: none; font-weight: 600; padding: 4px 0; border-bottom: 3px solid transparent; transition: border-color .2s, color .2s; }
+nav a:hover { color: var(--indigo); border-bottom-color: var(--amber); }
+
+/* Sections */
+main { max-width: 920px; margin: 0 auto; padding: 0 24px; }
+section { padding: 56px 0 8px; }
+h2 { font-size: 1.8rem; margin-bottom: 22px; }
+.about { display: flex; gap: 36px; align-items: center; }
+.about img { width: 180px; height: 180px; border-radius: 50%; object-fit: cover; border: 6px solid var(--lilac); }
+blockquote { margin-top: 16px; padding-left: 16px; border-left: 4px solid var(--amber); color: var(--muted); }
+
+/* Skills */
+.skills { list-style: none; display: flex; flex-wrap: wrap; gap: 12px; }
+.skills li { background: var(--lilac); color: var(--indigo-dark); font-weight: 600; padding: 6px 18px; border-radius: 20px; }
+
+/* Project cards: side by side with Flexbox */
+.cards { display: flex; gap: 24px; }
+article { flex: 1; background: var(--white); border: 1px solid var(--lilac); border-top: 5px solid var(--indigo); border-radius: 6px; overflow: hidden; transition: border-color .2s; }
+article:hover { border-color: var(--indigo); }
+article img { width: 100%; display: block; }
+article div { padding: 18px; }
+article h3 { margin-bottom: 2px; }
+article small { color: var(--muted); }
+article p { margin-top: 8px; }
+
+/* Contact form */
+form { background: var(--white); border: 1px solid var(--lilac); padding: 28px; border-radius: 6px; }
+label { display: block; font-weight: 600; margin: 14px 0 4px; }
+input, textarea { width: 100%; padding: 11px; font: inherit; border: 1px solid #b9bfd9; border-radius: 6px; }
+input:focus, textarea:focus { border-color: var(--indigo); outline: none; box-shadow: 0 0 0 3px var(--lilac); }
+textarea { height: 120px; resize: vertical; }
+form button { margin-top: 20px; }
+
+footer { margin-top: 64px; background: var(--ink); color: var(--lilac); text-align: center; padding: 24px; }
+
+/* Tablets and phones: cards stack one below the other */
+@media (max-width: 700px) {
+  .cards { flex-direction: column; }
+  .about { flex-direction: column; text-align: center; }
+  header { padding: 56px 20px 44px; }
+  header h1 { font-size: 2.4rem; }
+  main { padding: 0 20px; }
+  nav ul { padding: 12px 20px; gap: 6px 20px; }
+  form { padding: 20px; }
+}
+
+/* Very small phones */
+@media (max-width: 380px) {
+  header h1 { font-size: 2.1rem; }
+  h2 { font-size: 1.5rem; }
+}
